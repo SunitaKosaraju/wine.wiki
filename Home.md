@@ -12,10 +12,12 @@ To start with, I examined the data.  First, I found that there is no missing dat
 
 I saw that the quality variable had the following distribution: 
 
+
 table(wine$quality)
 
   3   4   5   6   7   8 
  10  53 681 638 199  18 
+
 
 This table shows that the most common quality rank is 5.  If we thus set this as the baseline, the model is accurate 42.5% of the time.  Thus, any model that I use, must have an accuracy rate better than 42.5% threshold.
 
@@ -42,7 +44,7 @@ I tried a Knn approach using cross validation.  I tried this approach by convert
 •	Experience : Knn using 10 fold cross validation
 •	Performances : The K value of 1 results in 65% accuracy.  I will use this model for predicting wine quality rather than using the linear regression.  The recall is also 65%.
 
-## Part 3) DISCUSSION What does the research say?
+## Part 3) Comparing my work against Portuguese academics
 
  Other researchers have built predictive models using this data.  For example,  researchers from the University of Minho in Portugal were able to predict the correct class of wine with an accuracy of 62.5% (where T=0.5).  
  In comparison, my model predicted 65% accuracy.  (See their paper at http://repositorium.sdum.uminho.pt/bitstream/1822/10029/1/wine5.pdf)

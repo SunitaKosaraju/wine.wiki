@@ -2,13 +2,16 @@
 
 In this project, I aimed to beat the sommeliers in predicting the quality of red wine from Portugal.
 
-Approaches:
+## Approaches:
 
 I tried 2 approaches for this problem.  First linear regression, then knn.  I used 10 fold cross validation using the Weka tool for both models in order to check the accuracy of my predictions.  
 
-Steps: 
+## Exploration 
 
-To start with, I examined the data.  I saw that the quality variable had the following distribution: 
+To start with, I examined the data.  First, I found that there is no missing data.  
+
+I saw that the quality variable had the following distribution: 
+
 table(wine$quality)
 
   3   4   5   6   7   8 
@@ -16,7 +19,7 @@ table(wine$quality)
 
 This table shows that the most common quality rank is 5.  If we thus set this as the baseline, the model is accurate 42.5% of the time.  Thus, any model that I use, must have an accuracy rate better than 42.5% threshold.
 
-Part 1) LINEAR REGRESSION
+## Part 1) LINEAR REGRESSION
 
 I tried linear regression.  The reason is because I wanted to see which variables affect the quality of wine (and how much they affect the quality).  I understood that the quality variable is a discrete one while linear regression is usually more appropriate for continuous outcome variables, so in my code, I rounded outcome results so that they would match the discrete distribution in the training set so that I could check the accuracy of the model against the training set.  
 
@@ -32,14 +35,14 @@ I observed the R-square, RSME and accuracy of the model.  This results in an R-s
 
 Given the low R-square, and the discrepancy in the error analysis, I decided to use another algorithm (classification) and compare the results by looking at the errors and accuracy of the two algorithms.  I also realized that linear regression is not appropriate for this type of problem.
 
-Part 2)  KNN CLASSIFICATION
+## Part 2)  KNN CLASSIFICATION
 
 I tried a Knn approach using cross validation.  I tried this approach by converting quality to a factor and then using the rWeka and rJava tools to calculate Knn.
 •	Task: To predict the quality of wine.  Quality of wine is organized into 8 possible classes.
 •	Experience : Knn using 10 fold cross validation
 •	Performances : The K value of 1 results in 65% accuracy.  I will use this model for predicting wine quality rather than using the linear regression.  The recall is also 65%.
 
-Part 3) DISCUSSION What does the research say?
+## Part 3) DISCUSSION What does the research say?
 
  Other researchers have built predictive models using this data.  For example,  researchers from the University of Minho in Portugal were able to predict the correct class of wine with an accuracy of 62.5% (where T=0.5).  
  In comparison, my model predicted 65% accuracy.  (See their paper at http://repositorium.sdum.uminho.pt/bitstream/1822/10029/1/wine5.pdf)

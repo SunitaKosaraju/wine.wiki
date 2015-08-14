@@ -39,7 +39,7 @@ I tried a Knn approach using cross validation.  I tried this approach by convert
 •	Experience : Knn using 10 fold cross validation
 •	Performances : The K value of 1 results in 65% accuracy.  I will use this model for predicting wine quality rather than using the linear regression.  The recall is also 65%.
 
-Part 3) Discussion: What does the research say?
+Part 3) DISCUSSION What does the research say?
 
  Other researchers have built predictive models using this data.  For example,  researchers from the University of Minho in Portugal were able to predict the correct class of wine with an accuracy of 62.5% (where T=0.5).  
  In comparison, my model predicted 65% accuracy.  (See their paper at http://repositorium.sdum.uminho.pt/bitstream/1822/10029/1/wine5.pdf)

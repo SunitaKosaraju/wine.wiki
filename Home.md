@@ -22,8 +22,7 @@ table(wine$quality)
 
 This table shows that the most common quality rank is 5.  If we thus set this as the baseline, the model is accurate 42.5% of the time.  Thus, any model that I use, must have an accuracy rate better than 42.5% threshold.
 
-## Part 1) LINEAR REGRESSION
-
+## Part 1) Linear Regression
 I tried linear regression.  The reason is because I wanted to see which variables affect the quality of wine (and how much they affect the quality).  I understood that the quality variable is a discrete one while linear regression is usually more appropriate for continuous outcome variables, so in my code, I rounded outcome results so that they would match the discrete distribution in the training set so that I could check the accuracy of the model against the training set.  
 
 My Task, Experience and Performance variables are set as follows: 
@@ -38,7 +37,7 @@ I observed the R-square, RSME and accuracy of the model.  This results in an R-s
 
 Given the low R-square, and the discrepancy in the error analysis, I decided to use another algorithm (classification) and compare the results by looking at the errors and accuracy of the two algorithms.  I also realized that linear regression is not appropriate for this type of problem.
 
-## Part 2)  KNN CLASSIFICATION
+## Part 2)  KNN Classification
 
 I tried a Knn approach using cross validation.  I tried this approach by converting quality to a factor and then using the rWeka and rJava tools to calculate Knn.
 •	Task: To predict the quality of wine.  Quality of wine is organized into 8 possible classes.

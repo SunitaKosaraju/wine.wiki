@@ -24,7 +24,7 @@ I saw that the quality variable had the following distribution:
 
 This table shows that the most common quality rank is 5.  If we thus set this as the baseline, the model is accurate 42.5% of the time.  Thus, any model that I use, must have an accuracy rate better than 42.5% threshold.
 
-#baseline model- this shows that the most common quality rank is 5.  If we thus set this as the baseline, the model is accurate 42.5% of the time.
+``baseline model- this shows that the most common quality rank is 5.  If we thus set this as the baseline, the model is accurate 42.5% of the time.
 
 ``mean(wine$quality)
 ``baseline<- 681/nrow(wine)

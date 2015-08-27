@@ -1,1 +1,0 @@
-http://www.mywinetribe.com/wp-content/uploads/2012/09/shutterstock_1013504321.jpg

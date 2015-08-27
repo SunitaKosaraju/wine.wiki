@@ -26,9 +26,9 @@ This table shows that the most common quality rank is 5.  If we thus set this as
 
 #baseline model- this shows that the most common quality rank is 5.  If we thus set this as the baseline, the model is accurate 42.5% of the time.
 
->mean(wine$quality)
->baseline<- 681/nrow(wine)
->baseline
+``mean(wine$quality)
+``baseline<- 681/nrow(wine)
+``baseline
 
 
 ## Part 1) Linear Regression

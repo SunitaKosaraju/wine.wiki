@@ -16,13 +16,20 @@ To start with, I examined the data.  First, I found that there is no missing dat
 I saw that the quality variable had the following distribution: 
 
 
-table(wine$quality)
-
+>table(wine$quality)
+>hist(wine$quality,col="red",labels=TRUE)
   3   4   5   6   7   8 
  10  53 681 638 199  18 
 
 
 This table shows that the most common quality rank is 5.  If we thus set this as the baseline, the model is accurate 42.5% of the time.  Thus, any model that I use, must have an accuracy rate better than 42.5% threshold.
+
+#baseline model- this shows that the most common quality rank is 5.  If we thus set this as the baseline, the model is accurate 42.5% of the time.
+
+>mean(wine$quality)
+>baseline<- 681/nrow(wine)
+>baseline
+
 
 ## Part 1) Linear Regression
 I tried linear regression.  The reason is because I wanted to see which variables affect the quality of wine (and how much they affect the quality).  I understood that the quality variable is a discrete one while linear regression is usually more appropriate for continuous outcome variables, so in my code, I rounded outcome results so that they would match the discrete distribution in the training set so that I could check the accuracy of the model against the training set.  

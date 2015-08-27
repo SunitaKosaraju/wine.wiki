@@ -4,6 +4,7 @@ In this project, I aimed to beat the sommeliers in predicting the quality of red
 
 The wine data set includes variables for the following features of wine :fixed.acidity, volatile.acidity,citric.acid, residual.sugar, chlorides, free.sulfur.dioxide, total.sulfur.dioxide,density, pH	sulphates, and alcohol
 
+![](https://www.google.ca/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0CAcQjRxqFQoTCKWkrfadyscCFQRYkgod4wAHfg&url=http%3A%2F%2Fwomanshow.com%2Fwine-lounge%2F&ei=toTfVaXxJISwyQTjgZzwBw&psig=AFQjCNFZjrlELKAdguYpGDNzambTanTcVQ&ust=1440798218146306)
 ## Approaches:
 At its heart, this is a classification problem.  The idea is to predict the class of a given wine based on its chemical properties.  I tried 2 approaches for this problem.  First linear regression, then knn.  I used 10 fold cross validation using the Weka tool for both models in order to check the accuracy of my predictions.  
 

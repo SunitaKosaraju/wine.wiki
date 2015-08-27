@@ -7,7 +7,7 @@ The wine data set includes variables for the following features of wine :fixed.a
 ## Approaches:
 At its heart, this is a classification problem.  The idea is to predict the class of a given wine based on its chemical properties.  I tried 2 approaches for this problem.  First linear regression, then knn.  I used 10 fold cross validation using the Weka tool for both models in order to check the accuracy of my predictions.  
 
-*Note- I used linear regression (with rounding) for experimental purposes.  It's obviously not the most appropriate method for a classification problem of this type. 
+*Note- I used linear regression (with rounding) for experimental purposes.  It's not the most elegant/ appropriate  method for a classification problem of this type. 
 
 ## Exploration 
 

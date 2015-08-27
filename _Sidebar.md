@@ -1,1 +1,1 @@
-![](http://i.dailymail.co.uk/i/pix/2008/06/30/article-1030652-0122671A000004B0-773_468x556.jpg)
+http://static1.squarespace.com/static/52cf4162e4b0dd5b534e6e0b/t/52d2f53de4b0587f97c827b0/1389557054462/wine-bottle-sizes-4.jpg?format=1500w

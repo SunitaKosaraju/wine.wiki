@@ -7,6 +7,8 @@ The wine data set includes variables for the following features of wine :fixed.a
 ## Approaches:
 At its heart, this is a classification problem.  The idea is to predict the class of a given wine based on its chemical properties.  I tried 2 approaches for this problem.  First linear regression, then knn.  I used 10 fold cross validation using the Weka tool for both models in order to check the accuracy of my predictions.  
 
+*Note- I used linear regression (with rounding) for experimental purposes.  It's obviously not the most appropriate method for a classification problem of this type. 
+
 ## Exploration 
 
 To start with, I examined the data.  First, I found that there is no missing data.  
@@ -35,7 +37,7 @@ This was: model1<- lm(quality ~ alcohol + volatile.acidity + sulphates + total.s
 
 I observed the R-square, RSME and accuracy of the model.  This results in an R-square of 0.3567 and a standard error of 0.6477.  This concerns me as the R-square is very low and the standard error is very high!  This makes me conclude that perhaps linear regression is NOT the best algorithm for this dataset. I run a Pred(25) function to check the error distribution of the model and note that 95% of the data has less than 25% of error from the expected value.  This seems to conflict with the high standard error.    Finally, I check the accuracy of the model using a confusion matrix.  I find that after rounding the outcome variables, the accuracy is 60%.  This is close to the academic researchers accuracy rate of 63%.  
 
-Given the low R-square, and the discrepancy in the error analysis, I decided to use another algorithm (classification) and compare the results by looking at the errors and accuracy of the two algorithms.  I also realized that linear regression is not appropriate for this type of problem.
+Given the low R-square, and the discrepancy in the error analysis, I decided to use another algorithm (classification) and compare the results by looking at the errors and accuracy of the two algorithms.  
 
 ## Part 2)  KNN Classification
 
